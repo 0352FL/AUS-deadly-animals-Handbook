@@ -3,11 +3,11 @@
 
 因为我住在墨尔本，所以VIC加粗了，但别的洲也有
 
-本手册由Claude大小姐整理，我进行调整
+本手册由Claude大小姐整理，我进行调整，内容数据并非 AI 直接生成
 
-内页照片和数据都标注了来源，大部分来自Australian Museum、墨尔本大学 AVRU、AIHW、Healthdirect 及相关学术文献
+照片和数据都标注了来源，大部分来自Australian Museum、墨尔本大学 AVRU、AIHW、Healthdirect 及相关学术文献
 
-内容并非 AI 直接生成，封面插画由 豆包AI 生成
+封面插画由豆包AI生成，Claude排版
 
 澳洲的户外资源很棒，但进行户外活动时一定要注意安全啊
 
