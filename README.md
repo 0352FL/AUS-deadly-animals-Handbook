@@ -13,4 +13,4 @@
 
 祝在澳洲的大伙活下去
 
-本手册以 CC BY-SA 4.0 协议发布。内页照片来自 Wikimedia Commons，作者与协议见各图下方署名。封面插画由 AI 生成。
+本手册以 CC BY-SA 4.0 协议发布。内页照片来自 Wikimedia Commons，作者与协议见各图下方署名
